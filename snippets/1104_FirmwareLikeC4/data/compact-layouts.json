@@ -1,0 +1,579 @@
+[
+  {
+    "view": "RepositoryMap",
+    "spacing": 0.82,
+    "before": {
+      "x": 55.0,
+      "y": 30.0,
+      "width": 2182.5,
+      "height": 875.0
+    },
+    "after": {
+      "x": 55.0,
+      "y": 30.0,
+      "width": 1865.25,
+      "height": 758.0
+    }
+  },
+  {
+    "view": "CoordinatorModules",
+    "spacing": 0.97,
+    "before": {
+      "x": 417,
+      "y": 399,
+      "width": 3579,
+      "height": 1428
+    },
+    "after": {
+      "x": 50,
+      "y": -25,
+      "width": 3025,
+      "height": 1210
+    },
+    "arrangement": "Original role/row arrangement with tightened columns"
+  },
+  {
+    "view": "CoordinatorInternals",
+    "spacing": 0.82,
+    "before": {
+      "x": 50.0,
+      "y": 75.0,
+      "width": 1713.75,
+      "height": 1205.0
+    },
+    "after": {
+      "x": 50.0,
+      "y": 75.0,
+      "width": 1480.875,
+      "height": 1038.5
+    }
+  },
+  {
+    "view": "CoordinatorRfInterfaces",
+    "spacing": 0.82,
+    "before": {
+      "x": -5.0,
+      "y": -10.0,
+      "width": 2217.5,
+      "height": 2066.25
+    },
+    "after": {
+      "x": -5.0,
+      "y": -10.0,
+      "width": 1913.75,
+      "height": 1768.125
+    }
+  },
+  {
+    "view": "CoordinatorDependencies",
+    "spacing": 0.82,
+    "before": {
+      "x": -179.0,
+      "y": 20.0,
+      "width": 2930.0,
+      "height": 3050.0
+    },
+    "after": {
+      "x": 0.0,
+      "y": 20.0,
+      "width": 2383.0,
+      "height": 2574.7999999999997
+    }
+  },
+  {
+    "view": "StackModules",
+    "spacing": 0.82,
+    "before": {
+      "x": 48.0,
+      "y": 37.0,
+      "width": 3222.0,
+      "height": 2488.0
+    },
+    "after": {
+      "x": 50.0,
+      "y": -47.0,
+      "width": 2716.0,
+      "height": 2183.2
+    }
+  },
+  {
+    "view": "TestModules",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 971.0,
+      "height": 642.5
+    },
+    "after": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 872.0,
+      "height": 577.25
+    }
+  },
+  {
+    "view": "NodeModules",
+    "spacing": 0.82,
+    "before": {
+      "x": 266,
+      "y": 113,
+      "width": 4645,
+      "height": 1635
+    },
+    "after": {
+      "x": 208.0,
+      "y": 136.0,
+      "width": 3966.1000000000004,
+      "height": 1428.1599999999999
+    }
+  },
+  {
+    "view": "CoordinatorRuntime",
+    "spacing": 0.82,
+    "before": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 2317.0,
+      "height": 2457.5
+    },
+    "after": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 2008.3,
+      "height": 2088.95
+    }
+  },
+  {
+    "view": "CoordinatorRfPolicy",
+    "spacing": 0.82,
+    "before": {
+      "x": -66.0,
+      "y": -56.0,
+      "width": 2310.75,
+      "height": 2815.0
+    },
+    "after": {
+      "x": -71.4,
+      "y": -56.0,
+      "width": 2001.375,
+      "height": 2382.1
+    }
+  },
+  {
+    "view": "CoordinatorUart",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -56.0,
+      "width": 2202.0,
+      "height": 1190.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -56.0,
+      "width": 1894.1999999999998,
+      "height": 1059.5
+    }
+  },
+  {
+    "view": "CoordinatorRouting",
+    "spacing": 0.82,
+    "before": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 1786.25,
+      "height": 2996.25
+    },
+    "after": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 1579.925,
+      "height": 2530.725
+    }
+  },
+  {
+    "view": "CoordinatorPackets",
+    "spacing": 0.82,
+    "before": {
+      "x": -77.25,
+      "y": -56.0,
+      "width": 1762.75,
+      "height": 1190.0
+    },
+    "after": {
+      "x": -79.725,
+      "y": -56.0,
+      "width": 1551.475,
+      "height": 1059.5
+    }
+  },
+  {
+    "view": "CoordinatorCatalogue",
+    "spacing": 0.82,
+    "before": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 1779.0,
+      "height": 1370.0
+    },
+    "after": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 1564.8,
+      "height": 1197.1999999999998
+    }
+  },
+  {
+    "view": "CoordinatorMembership",
+    "spacing": 0.82,
+    "before": {
+      "x": -112.0,
+      "y": -71.25,
+      "width": 1204.5,
+      "height": 1571.25
+    },
+    "after": {
+      "x": -79.725,
+      "y": -77.325,
+      "width": 1068.275,
+      "height": 1375.7250000000001
+    }
+  },
+  {
+    "view": "CoordinatorDiagnostics",
+    "spacing": 0.82,
+    "before": {
+      "x": -141.0,
+      "y": -56.0,
+      "width": 1292.25,
+      "height": 2222.5
+    },
+    "after": {
+      "x": -72.0,
+      "y": -56.0,
+      "width": 1107.6,
+      "height": 1896.25
+    }
+  },
+  {
+    "view": "StackRadio",
+    "spacing": 0.82,
+    "before": {
+      "x": -57.0,
+      "y": 0.0,
+      "width": 2347.0,
+      "height": 1475.0
+    },
+    "after": {
+      "x": -57.0,
+      "y": 0.0,
+      "width": 2026.6,
+      "height": 1273.4
+    }
+  },
+  {
+    "view": "StackRfCommon",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1606.5,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1396.35,
+      "height": 280.0
+    }
+  },
+  {
+    "view": "StackCodec",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1570.0,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1363.0,
+      "height": 280.0
+    }
+  },
+  {
+    "view": "StackCoordinatorConfig",
+    "spacing": 0.82,
+    "before": {
+      "x": -57.0,
+      "y": -56.0,
+      "width": 1065.25,
+      "height": 772.5
+    },
+    "after": {
+      "x": -57.0,
+      "y": -56.0,
+      "width": 959.7249999999999,
+      "height": 707.25
+    }
+  },
+  {
+    "view": "StackPlatform",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 420.0,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 420.0,
+      "height": 280.0
+    }
+  },
+  {
+    "view": "StackComponents",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1652.25,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1437.8249999999998,
+      "height": 280.0
+    }
+  },
+  {
+    "view": "StackDebug",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 970.0,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 871.0,
+      "height": 280.0
+    }
+  },
+  {
+    "view": "TestRunner",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 971.25,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -74.0,
+      "width": 872.025,
+      "height": 304.0
+    }
+  },
+  {
+    "view": "TestBench",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1016.0,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -74.0,
+      "width": 908.9,
+      "height": 304.0
+    }
+  },
+  {
+    "view": "TestDebugger",
+    "spacing": 0.82,
+    "before": {
+      "x": -50.0,
+      "y": -50.0,
+      "width": 1017.5,
+      "height": 280.0
+    },
+    "after": {
+      "x": -50.0,
+      "y": -74.0,
+      "width": 909.95,
+      "height": 304.0
+    }
+  },
+  {
+    "view": "NodeProtocolCallbacks",
+    "spacing": 0.82,
+    "before": {
+      "x": -57.0,
+      "y": -56.0,
+      "width": 1135.5,
+      "height": 1860.0
+    },
+    "after": {
+      "x": -57.0,
+      "y": -56.0,
+      "width": 1027.05,
+      "height": 1599.0
+    }
+  },
+  {
+    "view": "NodeApplication",
+    "spacing": 0.82,
+    "before": {
+      "x": -55.0,
+      "y": -40.0,
+      "width": 1815.0,
+      "height": 1127.5
+    },
+    "after": {
+      "x": -55.0,
+      "y": -40.0,
+      "width": 1603.5,
+      "height": 1008.25
+    }
+  },
+  {
+    "view": "NodeSensors",
+    "spacing": 0.82,
+    "before": {
+      "x": -55.0,
+      "y": -40.0,
+      "width": 2252.5,
+      "height": 1135.0
+    },
+    "after": {
+      "x": -55.0,
+      "y": -40.0,
+      "width": 1962.25,
+      "height": 1004.5
+    }
+  },
+  {
+    "view": "NodeBattery",
+    "spacing": 0.82,
+    "before": {
+      "x": 0.0,
+      "y": 70.0,
+      "width": 1650.0,
+      "height": 842.5
+    },
+    "after": {
+      "x": 0.0,
+      "y": 70.0,
+      "width": 1438.5,
+      "height": 741.25
+    }
+  },
+  {
+    "view": "NodeBoardSupport",
+    "spacing": 0.82,
+    "before": {
+      "x": 0.0,
+      "y": 35.0,
+      "width": 1705.0,
+      "height": 973.75
+    },
+    "after": {
+      "x": 0.0,
+      "y": 35.0,
+      "width": 1493.5,
+      "height": 848.875
+    }
+  },
+  {
+    "view": "NodeOutputs",
+    "spacing": 0.82,
+    "before": {
+      "x": -55.0,
+      "y": -40.0,
+      "width": 1815.0,
+      "height": 1385.0
+    },
+    "after": {
+      "x": -55.0,
+      "y": -40.0,
+      "width": 1603.5,
+      "height": 1209.5
+    }
+  },
+  {
+    "view": "RFTransport",
+    "spacing": 0.94,
+    "before": {
+      "x": -396,
+      "y": 212,
+      "width": 2233,
+      "height": 898
+    },
+    "after": {
+      "x": -426.0,
+      "y": 182.0,
+      "width": 2186.2799999999997,
+      "height": 920.6199999999999
+    }
+  },
+  {
+    "view": "KeyGroupSync",
+    "spacing": 0.82,
+    "before": {
+      "x": 50.0,
+      "y": -25.0,
+      "width": 2020.0,
+      "height": 985.0
+    },
+    "after": {
+      "x": 50.0,
+      "y": -25.0,
+      "width": 1732.0,
+      "height": 881.5
+    }
+  },
+  {
+    "view": "NodeSettings",
+    "spacing": 0.82,
+    "before": {
+      "x": 55.0,
+      "y": 35.0,
+      "width": 2182.5,
+      "height": 678.75
+    },
+    "after": {
+      "x": 55.0,
+      "y": 35.0,
+      "width": 1865.25,
+      "height": 616.875
+    }
+  },
+  {
+    "view": "KeyStorage",
+    "spacing": 0.82,
+    "before": {
+      "x": 0.0,
+      "y": 30.0,
+      "width": 1705.0,
+      "height": 653.75
+    },
+    "after": {
+      "x": 0.0,
+      "y": 30.0,
+      "width": 1493.5,
+      "height": 596.375
+    }
+  }
+]

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="310" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 310" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="310"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-310)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="13" y="289" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,578) scale(1,-1)">Host test runner</text>
+			<path d="M 55,275 L 55,25 Z" style="stroke: rgb(71%,78%,80%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 4;"/>
+			<text x="193" y="289" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,578) scale(1,-1)">Node</text>
+			<path d="M 235,275 L 235,25 Z" style="stroke: rgb(71%,78%,80%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 4;"/>
+			<text x="398" y="289" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,578) scale(1,-1)">Coordinator</text>
+			<path d="M 440,275 L 440,25 Z" style="stroke: rgb(71%,78%,80%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 4;"/>
+			<path d="M 55,263 L 440,263 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="440 263, 433.6969 266.0448, 433.6969 259.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="63" y="270" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,540) scale(1,-1)">1. Két ACK eldobásának beállítása</text>
+			<path d="M 55,230 L 235,230 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="235 230, 228.6969 233.0448, 228.6969 226.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="63" y="237" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,474) scale(1,-1)">2. Szoftveres eseményindítás</text>
+			<path d="M 235,199 L 440,199 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="440 199, 433.6969 202.0448, 433.6969 195.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="243" y="206" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,412) scale(1,-1)">3. RF adatküldés: k sorszám</text>
+			<path d="M 440,174 L 55,174 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="55 174, 61.30313 170.9552, 61.30313 177.0448" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="63" y="181" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,362) scale(1,-1)">4. Egyetlen UART továbbítás</text>
+			<path d="M 235,145 L 440,145 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="440 145, 433.6969 148.0448, 433.6969 141.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="243" y="152" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,304) scale(1,-1)">5. RF ismétlés: ugyanaz a k</text>
+			<path d="M 235,106 L 440,106 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="440 106, 433.6969 109.0448, 433.6969 102.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="243" y="113" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,226) scale(1,-1)">6. Újabb RF ismétlés: k</text>
+			<path d="M 440,72 L 235,72 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="235 72, 241.3031 68.95524, 241.3031 75.04476" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="243" y="79" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,158) scale(1,-1)">7. Érvényes ACK(k)</text>
+			<path d="M 55,39 L 235,39 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="235 39, 228.6969 42.04476, 228.6969 35.95524" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="63" y="46" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,92) scale(1,-1)">8. Állapot és számlálók lekérdezése</text>
+			<text x="312" y="183" style="font-family: Arial; font-size: 8px;fill: rgb(76%,41%,15%); stroke:none;" transform="translate(0,366) scale(1,-1)">ACK #1 eldobva</text>
+			<text x="312" y="129" style="font-family: Arial; font-size: 8px;fill: rgb(76%,41%,15%); stroke:none;" transform="translate(0,258) scale(1,-1)">ACK #2 eldobva</text>
+		</g>
+	</g>
+</svg>

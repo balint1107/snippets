@@ -1,0 +1,502 @@
+{
+  "views": {
+    "CoordinatorCatalogue": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 21,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorDependencies": {
+      "before": {
+        "sharedLineLength": 11871,
+        "crossings": 14,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 16,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorDiagnostics": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 6,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 5,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorInternals": {
+      "before": {
+        "sharedLineLength": 1829,
+        "crossings": 6,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 35,
+        "crossings": 12,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorMembership": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorModules": {
+      "before": {
+        "sharedLineLength": 1818,
+        "crossings": 17,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 10,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorPackets": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorRfInterfaces": {
+      "before": {
+        "sharedLineLength": 682,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 2,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorRfPolicy": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 2,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorRouting": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 2,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorRuntime": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 1,
+        "overlappingLabels": 0
+      }
+    },
+    "CoordinatorUart": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "KeyGroupSync": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "KeyStorage": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeProtocolCallbacks": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "RFTransport": {
+      "before": {
+        "sharedLineLength": 232,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "RepositoryMap": {
+      "before": {
+        "sharedLineLength": 216,
+        "crossings": 3,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeApplication": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeBattery": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeBoardSupport": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeModules": {
+      "before": {
+        "sharedLineLength": 7901,
+        "crossings": 42,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 174,
+        "crossings": 27,
+        "overlappingLabels": 1
+      }
+    },
+    "NodeOutputs": {
+      "before": {
+        "sharedLineLength": 240,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeSensors": {
+      "before": {
+        "sharedLineLength": 30,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "NodeSettings": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackCoordinatorConfig": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackCodec": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackComponents": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackDebug": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackModules": {
+      "before": {
+        "sharedLineLength": 3176,
+        "crossings": 21,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 16,
+        "overlappingLabels": 0
+      }
+    },
+    "StackPlatform": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackRadio": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "StackRfCommon": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "TestBench": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "TestDebugger": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "TestModules": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "TestRunner": {
+      "before": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "coordinatorRF": {
+      "before": {
+        "sharedLineLength": 760,
+        "crossings": 2,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "index": {
+      "before": {
+        "sharedLineLength": 216,
+        "crossings": 3,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    },
+    "nodeRF": {
+      "before": {
+        "sharedLineLength": 232,
+        "crossings": 1,
+        "overlappingLabels": 0
+      },
+      "after": {
+        "sharedLineLength": 0,
+        "crossings": 0,
+        "overlappingLabels": 0
+      }
+    }
+  },
+  "failures": [
+    "CoordinatorModules.likec4 label placement policy 18rebex",
+    "CoordinatorModules.likec4 label placement policy d7vq6h",
+    "CoordinatorModules.likec4 label placement policy wxtvzx",
+    "CoordinatorModules.likec4 label placement policy 1k61vnm",
+    "CoordinatorModules.likec4 label placement policy 1cp9lvl",
+    "CoordinatorModules.likec4 label placement policy 1pfh16t",
+    "CoordinatorModules.likec4 label placement policy 1bjyg6u",
+    "CoordinatorModules.likec4 label placement policy 1i7c9yu",
+    "CoordinatorModules.likec4 label placement policy 1wr60wf",
+    "NodeModules.likec4 connector crosses unrelated node",
+    "NodeModules.likec4 connector crosses unrelated node",
+    "NodeModules.likec4 connector crosses unrelated node",
+    "NodeModules.likec4 connector crosses unrelated node",
+    "NodeModules.likec4 connector crosses unrelated node",
+    "NodeModules.likec4 callback intersects formal connection 1ba6sdv",
+    "NodeModules.likec4 label placement policy xzf1kt",
+    "NodeModules.likec4 label placement policy oste07",
+    "NodeModules.likec4 label placement policy 1ixnklk",
+    "NodeModules.likec4 label placement policy g1dhob",
+    "NodeModules.likec4 label placement policy 1lwntoz",
+    "NodeModules.likec4 label placement policy 1efd6v2",
+    "NodeModules.likec4 label placement policy 1sttg8w",
+    "NodeModules.likec4 label placement policy 1ba6sdv",
+    "NodeModules.likec4 label placement policy 1jp0qla",
+    "NodeModules.likec4 label placement policy egymg2",
+    "NodeModules.likec4 label placement policy 1y7xlz1",
+    "NodeModules.likec4 label placement policy 6vtpjx",
+    "NodeModules.likec4 label placement policy 1ttonyu"
+  ]
+}

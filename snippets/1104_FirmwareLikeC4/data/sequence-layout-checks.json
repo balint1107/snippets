@@ -1,0 +1,74 @@
+{
+  "sequences": 17,
+  "steps": 313,
+  "results": [
+    {
+      "view": "NodeProtocolCallbackSequence",
+      "steps": 22
+    },
+    {
+      "view": "CoordinatorProtocolCallbackSequence",
+      "steps": 32
+    },
+    {
+      "view": "CoordinatorPresenceCalibration",
+      "steps": 15
+    },
+    {
+      "view": "CoordinatorGatewayControl",
+      "steps": 16
+    },
+    {
+      "view": "CoordinatorPacketRouting",
+      "steps": 20
+    },
+    {
+      "view": "CoordinatorGatewayCatalogue",
+      "steps": 20
+    },
+    {
+      "view": "CoordinatorNodeSync",
+      "steps": 34
+    },
+    {
+      "view": "CoordinatorRfCallbacks",
+      "steps": 22
+    },
+    {
+      "view": "RFCalibrationSequence",
+      "steps": 13
+    },
+    {
+      "view": "RFSchedulerSequence",
+      "steps": 15
+    },
+    {
+      "view": "RFStateMachineSequence",
+      "steps": 28
+    },
+    {
+      "view": "CoordinatorRFStateMachineSequence",
+      "steps": 27
+    },
+    {
+      "view": "RFUnicastSequence",
+      "steps": 6
+    },
+    {
+      "view": "JoinSequence",
+      "steps": 6
+    },
+    {
+      "view": "KeyCatalogueSequence",
+      "steps": 13
+    },
+    {
+      "view": "GroupAssignmentSequence",
+      "steps": 14
+    },
+    {
+      "view": "CoordinatorUartIngress",
+      "steps": 10
+    }
+  ]
+}

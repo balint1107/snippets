@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input latency target</title>
+<style>
+  body { margin: 0; background: black; color: #aaa; font: 1rem system-ui; }
+  p { position: absolute; margin: 1rem; pointer-events: none; }
+  button { position: fixed; inset: 0; width: 100%; height: 100%; padding: 0;
+           border: 0; background: black; outline: none; touch-action: none; }
+  button.flash { background: white; }
+</style>
+<button type="button" aria-label="Input test area"></button>
+<p>Focus this window. Press Space or use the primary mouse button.</p>
+<script>
+  const target = document.querySelector('button');
+  let timer;
+  /** Turn the patch white immediately, then return it to black after 200 ms. */
+  function flash() {
+    target.classList.add('flash');
+    clearTimeout(timer);
+    timer = setTimeout(() => target.classList.remove('flash'), 200);
+  }
+  window.addEventListener('keydown', event => {
+    if (event.code !== 'Space') return;
+    event.preventDefault();
+    if (!event.repeat) flash();
+  });
+  target.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'mouse' && event.button === 0) flash();
+  });
+</script>
+</html>

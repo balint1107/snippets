@@ -1,0 +1,24 @@
+{
+  "frozen_harness": "70f631c79264b3cf8dc37282574bfcc42d8ef67a",
+  "study_seconds": 952.9,
+  "models": {
+    "devstral-small-2:24b": {
+      "trials": 9,
+      "code_checks_passed": 6,
+      "complete": 3,
+      "continuations": 6,
+      "median_local_seconds": 62.35,
+      "total_local_seconds": 662.98,
+      "generation_tokens_per_second": 42.3
+    },
+    "qwen3-coder:30b": {
+      "trials": 9,
+      "code_checks_passed": 6,
+      "complete": 0,
+      "continuations": 9,
+      "median_local_seconds": 27.12,
+      "total_local_seconds": 233.73,
+      "generation_tokens_per_second": 107.2
+    }
+  }
+}

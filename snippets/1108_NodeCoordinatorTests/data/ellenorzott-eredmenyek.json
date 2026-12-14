@@ -1,0 +1,154 @@
+{
+  "description": "Anonimizált futásösszesítő. Az R1–R5 történeti futások megmaradnak; az R6 újabb, eltérő firmware- és tesztprofil. A publikáció frissítése meglévő jelentések olvasási ellenőrzése, nem új hardverfutás.",
+  "runs": {
+    "R1-coordinator": {
+      "counts": {
+        "passed": 42
+      },
+      "cleanup": {
+        "passed": 42
+      },
+      "rawChunksHashVerified": 2691,
+      "recordedSerialPacketEvents": 2084
+    },
+    "R1-system": {
+      "counts": {
+        "passed": 34
+      },
+      "cleanup": {
+        "passed": 34
+      },
+      "rawChunksHashVerified": 38827,
+      "recordedSerialPacketEvents": 6480
+    },
+    "R2-system": {
+      "counts": {
+        "passed": 34
+      },
+      "cleanup": {
+        "passed": 34
+      },
+      "rawChunksHashVerified": 38451,
+      "recordedSerialPacketEvents": 6425
+    },
+    "R3a-system": {
+      "counts": {
+        "passed": 33,
+        "error": 1
+      },
+      "cleanup": {
+        "passed": 34
+      },
+      "rawChunksHashVerified": 38647,
+      "recordedSerialPacketEvents": 6491
+    },
+    "R3b-system": {
+      "counts": {
+        "passed": 8
+      },
+      "cleanup": {
+        "passed": 8
+      },
+      "rawChunksHashVerified": 3622,
+      "recordedSerialPacketEvents": 773
+    },
+    "R4-coordinator": {
+      "counts": {
+        "passed": 42
+      },
+      "cleanup": {
+        "passed": 42
+      },
+      "rawChunksHashVerified": 2700,
+      "recordedSerialPacketEvents": 2084
+    },
+    "R4-system": {
+      "counts": {
+        "passed": 38
+      },
+      "cleanup": {
+        "passed": 38
+      },
+      "rawChunksHashVerified": 40254,
+      "recordedSerialPacketEvents": 7006
+    },
+    "R5-group": {
+      "counts": {
+        "passed": 5
+      },
+      "cleanup": {
+        "passed": 5
+      },
+      "rawChunksHashVerified": 0,
+      "recordedSerialPacketEvents": 0
+    },
+    "R5-unicast": {
+      "counts": {
+        "passed": 7
+      },
+      "cleanup": {
+        "passed": 7
+      },
+      "rawChunksHashVerified": 0,
+      "recordedSerialPacketEvents": 0
+    },
+    "R5-resident": {
+      "counts": {
+        "passed": 35,
+        "error": 3
+      },
+      "cleanup": {
+        "passed": 38
+      },
+      "rawChunksHashVerified": 0,
+      "recordedSerialPacketEvents": 0
+    },
+    "R1-flood": {
+      "profiles": 20,
+      "sent": 1280,
+      "received": 1280,
+      "missing": 0,
+      "duplicates": 0,
+      "invalidFrames": 0,
+      "parserErrors": 0,
+      "perFrameCTS": true
+    },
+    "R6-focused": {
+      "counts": {
+        "passed": 4
+      },
+      "executionSuccess": true,
+      "coverageComplete": true,
+      "recoverySuccess": true,
+      "scope": "Egy kiválasztott node–coordinator pár; valódi RF, PC-emulált gateway UART."
+    },
+    "R6-system": {
+      "counts": {
+        "passed": 28
+      },
+      "executionSuccess": true,
+      "coverageComplete": true,
+      "recoverySuccess": true,
+      "scope": "Egy kiválasztott node–coordinator pár; valódi RF, PC-emulált gateway UART."
+    },
+    "R6-documented-checks": {
+      "evidenceType": "Tulajdonosi validációs dokumentáció összefoglalója",
+      "nativeSanitizerTests": {
+        "passed": 124,
+        "total": 124
+      },
+      "focusedPacketReplay": {
+        "matched": 1256,
+        "total": 1256
+      },
+      "fullPacketReplay": {
+        "matched": 3238,
+        "total": 3238
+      },
+      "invalidFrames": 0,
+      "sourceManifestFiles": 835,
+      "sourceManifestDrift": 0,
+      "sameProfileAsR5": false
+    }
+  }
+}

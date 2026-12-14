@@ -1,0 +1,20 @@
+{
+  "gpus": [
+    {
+      "name": "GPU A",
+      "utilization_percent": 0,
+      "memory_used": 1073741824,
+      "memory_total": 8589934592,
+      "temperature_c": 50,
+      "power_watts": 25
+    },
+    {
+      "name": "GPU B",
+      "utilization_percent": null,
+      "memory_used": null,
+      "memory_total": null,
+      "temperature_c": 33,
+      "power_watts": null
+    }
+  ]
+}

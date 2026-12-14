@@ -1,0 +1,176 @@
+{
+  "description": "A kiadás, a GitHub CI és a helyi validáció eltérő forrásállapothoz tartozó eredményei. Nem új tesztfuttatás.",
+  "release": {
+    "tag": "v0.2.0",
+    "source": "703a539606222f9bd95c6b6c19c94009721e6213",
+    "ciRun": 27012918429,
+    "windowsReleaseRun": 27012918426,
+    "asset": "nanobio-eval-manager-v0.2.0-windows-x64-setup.exe",
+    "sizeBytes": 36028273,
+    "sha256": "750f18f08da9ed9996eada60f99fc5c2b7a31a9636ad92ee5406382862a0235b"
+  },
+  "inspectedManagerSource": "43427fa9a74d0b9d7a06d38ffe5fcd6f32bca38e",
+  "windowsEvidence": {
+    "basis": "A Windows-ellenőrzési jegyzőkönyvben rögzített receipt összefoglalója; nem új natív futás",
+    "initialMatchingFiles": 93,
+    "plugins": [
+      "Microscope",
+      "Trainer",
+      "Cardio"
+    ],
+    "channels": [
+      "release",
+      "beta"
+    ],
+    "lifecycleResult": "passed",
+    "coversSubsequentEdits": false,
+    "interactiveDesktopVerified": false,
+    "gpuWorkloadVerified": false
+  },
+  "isolatedLinuxEvidence": {
+    "basis": "A lifecycle-tervezési dokumentum rögzített eredménye",
+    "passedTests": 287,
+    "passedSubtests": 7,
+    "equivalentToGithubCI": false
+  },
+  "applications": [
+    {
+      "workflows": [
+        {
+          "id": 261719745,
+          "name": "CI",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        },
+        {
+          "id": 261721140,
+          "name": "Release Windows Installer",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        }
+      ],
+      "runs": [
+        {
+          "id": 34247077985,
+          "name": "CI",
+          "state": null,
+          "conclusion": "failure",
+          "sha": "78b3254ca266e720ce6abec07af1342b5d07e7bb"
+        }
+      ],
+      "application": "nanobio-eval-manager"
+    },
+    {
+      "workflows": [
+        {
+          "id": 261870286,
+          "name": "CI",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        }
+      ],
+      "runs": [
+        {
+          "id": 46309531670,
+          "name": "CI",
+          "state": null,
+          "conclusion": "success",
+          "sha": "85da0204ab8459730beb8d73b0ebc25eb94d3f8a"
+        }
+      ],
+      "application": "nanobio-cardio-evaluator"
+    },
+    {
+      "workflows": [
+        {
+          "id": 265855546,
+          "name": "CI",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        },
+        {
+          "id": 270557936,
+          "name": "Dependency Graph",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        }
+      ],
+      "runs": [
+        {
+          "id": 46309314572,
+          "name": "Graph Update: pip in /. #1737356051",
+          "state": null,
+          "conclusion": "success",
+          "sha": "ab56ff422a3d5d69403932004330120249d79c17"
+        }
+      ],
+      "application": "nanobio-microscope-segmentation"
+    },
+    {
+      "workflows": [],
+      "runs": [],
+      "application": "nanobio-cellpose-trainer"
+    },
+    {
+      "workflows": [
+        {
+          "id": 264901886,
+          "name": "CI",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        }
+      ],
+      "runs": [
+        {
+          "id": 24893113818,
+          "name": "CI",
+          "state": null,
+          "conclusion": "success",
+          "sha": "4590d79b7cffdb431930edffea4d7c5d1475faf4"
+        }
+      ],
+      "application": "nanobio-reporting"
+    },
+    {
+      "workflows": [
+        {
+          "id": 353312443,
+          "name": "CI",
+          "state": "active",
+          "conclusion": null,
+          "sha": null
+        }
+      ],
+      "runs": [],
+      "application": "nanobio-microscope-mask-annotation"
+    },
+    {
+      "workflows": [],
+      "runs": [],
+      "application": "nanobio-holomonitor-analyser"
+    }
+  ],
+  "imageAligner": {
+    "source": "d4b9078",
+    "workflowPresentLocally": true,
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "originConfigured": false,
+    "remoteRunVerified": false
+  },
+  "microscopeCi": {
+    "id": 46309308946,
+    "conclusion": "success",
+    "sha": "ab56ff422a3d5d69403932004330120249d79c17",
+    "distinctFromDependencyGraph": true
+  }
+}

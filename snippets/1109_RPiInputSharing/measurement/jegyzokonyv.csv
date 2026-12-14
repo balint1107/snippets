@@ -1,0 +1,3 @@
+path,os,receiver,display,refresh_hz,camera_fps,source_marker,trials,matched,missed,extra,median_ms,p95_ms,max_ms,notes
+direct,,,,,,,,,,,,,,pending physical capture
+usbip,,,,,,,,,,,,,,pending physical capture

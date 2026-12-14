@@ -1,0 +1,4 @@
+SZINTETIKUS KONTROLL, NEM FIZIKAI MÉRÉS
+200 fps; előírt eltolás: 20 ms; két próba
+2 matched, 0 missed, 0 extra; median frame interval 5.00 ms
+Latency (ms): median 20.00, p95 20.00, max 20.00

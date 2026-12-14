@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="12" y="235" width="486" height="80" rx="7" ry="7" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,95%); fill-rule: evenodd;"/>
+			<text x="24" y="292" style="font-family: Arial-Bold; font-size: 12px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,584) scale(1,-1)">Host test runner - számítógép</text>
+			<text x="24" y="249" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,498) scale(1,-1)">Tesztterv • soros portok kizárólagos kezelése • emulált gateway • naplózás</text>
+			<rect x="12" y="113" width="140" height="64" rx="7" ry="7" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,95%); fill-rule: evenodd;"/>
+			<text x="24" y="154" style="font-family: Arial-Bold; font-size: 12px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,308) scale(1,-1)">Node</text>
+			<text x="24" y="127" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,254) scale(1,-1)">Tesztvezérlés + állapot</text>
+			<rect x="185" y="113" width="145" height="64" rx="7" ry="7" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,95%); fill-rule: evenodd;"/>
+			<text x="197" y="154" style="font-family: Arial-Bold; font-size: 12px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,308) scale(1,-1)">Coordinator A</text>
+			<text x="197" y="127" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,254) scale(1,-1)">UART + rádiós szerep</text>
+			<rect x="355" y="113" width="143" height="64" rx="7" ry="7" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,95%); fill-rule: evenodd;"/>
+			<text x="367" y="154" style="font-family: Arial-Bold; font-size: 12px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,308) scale(1,-1)">Coordinator B</text>
+			<text x="367" y="127" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,254) scale(1,-1)">UART + rádiós szerep</text>
+			<path d="M 82,235 L 82,177 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="82 177, 85.04476 183.3031, 78.95524 183.3031" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 89,177 L 89,235 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="89 235, 85.95524 228.6969, 92.04476 228.6969" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 257,235 L 257,177 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="257 177, 260.0448 183.3031, 253.9552 183.3031" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 264,177 L 264,235 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="264 235, 260.9552 228.6969, 267.0448 228.6969" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 426,235 L 426,177 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="426 177, 429.0448 183.3031, 422.9552 183.3031" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 433,177 L 433,235 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="433 235, 429.9552 228.6969, 436.0448 228.6969" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="24" y="267" style="font-family: Arial; font-size: 10px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,534) scale(1,-1)">USB / soros adapterek: UART vezérlés és megfigyelés</text>
+			<path d="M 150,147 L 185,147 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="185 147, 178.6969 150.0448, 178.6969 143.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 185,137 L 150,137 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="150 137, 156.3031 133.9552, 156.3031 140.0448" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 82,113 L 82,76 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="82 76, 85.04476 82.30313, 78.95524 82.30313" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 82,76 L 426,76 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="426 76, 419.6969 79.04476, 419.6969 72.95524" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 426,76 L 426,113 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="426 113, 422.9552 106.6969, 429.0448 106.6969" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 82,76 L 82,113 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="82 113, 78.95524 106.6969, 85.04476 106.6969" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 330,147 L 355,147 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="355 147, 348.6969 150.0448, 348.6969 143.9552" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 355,137 L 330,137 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="330 137, 336.3031 133.9552, 336.3031 140.0448" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="113" y="89" style="font-family: Arial; font-size: 10px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,178) scale(1,-1)">RF: node ↔ coordinator; coordinator ↔ coordinator</text>
+			<text x="12" y="39" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,78) scale(1,-1)">Folytonos: vezetékes vezérlés / napló. Szaggatott: valódi rádiós kapcsolat.</text>
+			<text x="12" y="20" style="font-family: Arial; font-size: 9px;fill: rgb(8%,20%,25%); stroke:none;" transform="translate(0,40) scale(1,-1)">Blokkvázlat, nem kapcsolási rajz. Tápellátást és nem igazolt pin-kötést nem ábrázol.</text>
+		</g>
+	</g>
+</svg>
